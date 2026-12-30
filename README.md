@@ -32,22 +32,28 @@ My work is centered around **Python and Django**, backend APIs, data modeling, a
 
 > Build products. Engineer systems. Solve real problems.
 
-## Currently Building
+## Current Focus — Nobino
 
-### [Nobino](https://github.com/mzulfikari/Nobino)
-An appointment-management SaaS project focused on the needs of barbershops and salons.
+My main focus right now is **Nobino**, a SaaS platform for appointment booking and business management, starting with barbershops and salons.
 
-- Exploring booking workflows, business and branch management, and staff operations.
-- Building around a structured backend and a product-first experience.
-- **Focus:** Django · API Design · SaaS Architecture
+I'm working on the product and its backend foundations, with particular attention to:
+
+- **Booking experience:** a clear customer journey for discovering services, choosing a branch, and booking an available time slot.
+- **Business and branch management:** modeling businesses, branches, working hours, services, and branch-specific pricing.
+- **Staff operations:** managing staff members, their branch assignments, and service availability.
+- **Booking lifecycle:** handling appointment statuses, schedule availability, and the operational flow around each reservation.
+- **Payments:** supporting configurable deposits and both online and in-person payment workflows.
+- **Backend architecture:** building maintainable Django APIs, clear domain boundaries, and a foundation that can grow with the product.
+
+**Core stack:** Python · Django · Django REST Framework · PostgreSQL · Redis · Docker
 
 ## Selected Projects
 
-| Project | What it explores | Technologies |
+| Project | Project overview | Technologies |
 | --- | --- | --- |
-| [Nobino](https://github.com/mzulfikari/Nobino) | Appointment and business-management SaaS | Python · Django |
-| [Oil Change Management](https://github.com/mzulfikari/Oil-Change-Django) | Business workflow and service management | Python · Django |
-| [Django REST API](https://github.com/mzulfikari/rest-api-django) | Backend API development | Python · Django REST Framework |
+| **Nobino** | SaaS platform for appointment booking and day-to-day management of salons and barbershops. Current work includes booking flows, branch and staff management, service configuration, scheduling, and payment workflows. | Python · Django · PostgreSQL · Redis |
+| **Oil Change Management** | A management system for organizing oil-change services and business operations, including structured service workflows and record keeping. | Python · Django |
+| **Django REST API** | A backend project focused on designing and implementing RESTful APIs with Django REST Framework. | Python · Django REST Framework |
 
 ## Technical Toolkit
 
