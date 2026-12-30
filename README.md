@@ -1,109 +1,126 @@
 <div align="center">
 
-# 👋 Hey, I'm Morteza Zolfaghari
+# Morteza Zolfaghari
 
-### Backend Developer · Python & Django · System Design
+### Backend Engineer · Software Product Builder
 
-**Founder & Co-Founder at [Knack](https://github.com/knack-pardaz-dev)**
+**Python · Django · API Engineering · System Design**
+
+Building practical software products with a focus on thoughtful architecture, maintainable code, and real-world problem solving.
+
+<br/>
 
 <a href="https://mzulfikari.github.io/">
-  <img src="https://img.shields.io/badge/🌐%20Live%20Resume-Visit%20My%20Portfolio-111111?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
+<a href="https://github.com/mzulfikari">
+  <img src="https://img.shields.io/badge/GitHub-mzulfikari-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header" width="100%" alt="" />
 
 </div>
 
----
+## About
 
-## 🧠 About Me
+I'm a Computer Science student and backend-focused software developer interested in building reliable applications and turning complex requirements into clear, maintainable systems.
 
-Software Developer focused on **backend engineering, API development, and real-world systems**.
+My work is centered around **Python and Django**, backend APIs, data modeling, authentication, and the engineering decisions behind production-oriented software. I enjoy exploring how architecture, infrastructure, and product thinking come together to solve practical problems.
 
-My main stack is **Python & Django**, with a strong interest in **System Design, Software Architecture, DevOps, and scalable backend systems**.
+I'm also involved in building **Knack**, a software development initiative focused on practical digital products and engineering solutions.
 
-I'm also building **Knack**, a software development brand focused on creating practical digital products and engineering solutions.
+> Build products. Engineer systems. Solve real problems.
 
-> **Build simple. Think deeply. Engineer for scale.**
+## Currently Building
 
----
+### [Nobino](https://github.com/mzulfikari/Nobino)
+An appointment-management SaaS project focused on the needs of barbershops and salons.
 
-## ⚙️ Tech Stack
+- Exploring booking workflows, business and branch management, and staff operations.
+- Building around a structured backend and a product-first experience.
+- **Focus:** Django · API Design · SaaS Architecture
+
+### [Smart Paper Analyzer](https://github.com/mzulfikari/Smart-Paper-Analyzer)
+An AI-powered academic paper assistant designed to help users extract structured insights from research papers.
+
+- Supports a workflow for understanding research problems, objectives, methodology, findings, and limitations.
+- Brings document processing and AI-assisted analysis together.
+- **Focus:** Django · Vue · AI Integration · Document Processing
+
+### [Knack](https://github.com/knack-pardaz-dev)
+A software development initiative centered on building useful digital products and engineering solutions.
+
+## Selected Projects
+
+| Project | What it explores | Technologies |
+| --- | --- | --- |
+| [Nobino](https://github.com/mzulfikari/Nobino) | Appointment and business-management SaaS | Python · Django |
+| [Smart Paper Analyzer](https://github.com/mzulfikari/Smart-Paper-Analyzer) | AI-assisted academic paper analysis | Django · Vue |
+| [Oil Change Management](https://github.com/mzulfikari/Oil-Change-Django) | Business workflow and service management | Python · Django |
+| [Django REST API](https://github.com/mzulfikari/rest-api-django) | Backend API development | Python · Django REST Framework |
+
+## Technical Toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,mysql,redis,docker,nginx,linux,git,github" />
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,mysql,redis,docker,nginx,linux,git,github,js,html,css,vue&perline=8" alt="Technology stack" />
 
 </div>
 
----
+### Backend Engineering
+Python · Django · Django REST Framework · FastAPI · REST APIs
 
-## 🏗️ Engineering Focus
+### Data & Infrastructure
+PostgreSQL · MySQL · Redis · Docker · Nginx · Linux
 
-**Backend** → Django · DRF · REST APIs · Business Logic
+### Engineering Practices
+API Design · Authentication · JWT · OTP · Modular Architecture · System Design
 
-**Architecture** → System Design · Modular Architecture · Service Layer
+### Development Tools
+Git · GitHub · VS Code
 
-**Security** → JWT · OTP · Authentication · Rate Limiting
+## Engineering Mindset
 
-**Infrastructure** → Docker · Nginx · Gunicorn · Redis · Celery
+I value engineering decisions that make software easier to understand, change, operate, and secure.
 
----
+- **Clarity over cleverness** — readable solutions are easier to maintain.
+- **Understand before abstracting** — abstractions should solve a real problem.
+- **Design for change** — keep responsibilities clear and components cohesive.
+- **Security by design** — treat authentication, authorization, and data protection as core concerns.
+- **Build around real needs** — let user and business problems guide technical choices.
 
-## 🚀 What I'm Building
+## Learning & Growth
 
-Currently focused on **production-oriented software** and improving my engineering fundamentals.
+I'm continuously strengthening my foundations and expanding my practical experience in:
 
-* 🔐 Secure authentication systems
-* 📅 Management & reservation platforms
-* 🔌 Scalable REST APIs
-* 🧩 Modular backend architectures
-* 🐳 Containerized deployments
-* ⚡ Asynchronous & distributed processing
-* 🚀 **Knack — building practical software products**
+- System Design and software architecture
+- Advanced Django and backend development
+- Database design and PostgreSQL
+- Redis, Celery, and asynchronous processing
+- Application security
+- DevOps and deployment workflows
+- AI-powered application development
 
----
+## Connect
 
-## 📌 Featured Project
+<div align="center">
 
-### 🏢 Salon Management System
+**Interested in backend engineering, thoughtful software architecture, and building useful products.**
 
-A real-world **reservation & management platform** built with a focus on clean architecture, authentication, business logic and scalability.
-
-`Python` · `Django` · `DRF` · `PostgreSQL` · `Redis` · `JWT` · `OTP` · `Docker`
-
----
-
-## 🧠 Engineering Principles
-
-```text
-Simple before complex.
-Understand before abstracting.
-Readable before clever.
-Design before scaling.
-Build for real problems.
-```
-
----
-
-## 📚 Currently Learning
-
-`System Design` · `Advanced Django` · `PostgreSQL` · `Redis & Celery` · `Backend Security` · `DevOps` · `AI Engineering`
-
----
-
-## 🏢 Knack
-
-Building software, exploring technology, and turning ideas into **practical digital products**.
-
+<a href="https://mzulfikari.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://github.com/mzulfikari">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 <a href="https://github.com/knack-pardaz-dev">
-  <img src="https://img.shields.io/badge/Knack-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Knack-Explore%20GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Knack" />
 </a>
 
----
+<br/><br/>
 
-<div align="center">
-
-### 🚀 Building · Learning · Improving
-
-**Software is never finished — it evolves.**
+*Build with purpose. Improve with every iteration.*
 
 </div>
