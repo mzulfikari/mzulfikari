@@ -53,7 +53,6 @@ I'm working on the product and its backend foundations, with particular attentio
 | --- | --- | --- |
 | **Nobino** | SaaS platform for appointment booking and day-to-day management of salons and barbershops. Current work includes booking flows, branch and staff management, service configuration, scheduling, and payment workflows. | Python · Django · PostgreSQL · Redis |
 | **Oil Change Management** | A management system for organizing oil-change services and business operations, including structured service workflows and record keeping. | Python · Django |
-| **Django REST API** | A backend project focused on designing and implementing RESTful APIs with Django REST Framework. | Python · Django REST Framework |
 
 ## Technical Toolkit
 
