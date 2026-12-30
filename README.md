@@ -29,7 +29,6 @@ I'm a Computer Science student and backend-focused software developer interested
 
 My work is centered around **Python and Django**, backend APIs, data modeling, authentication, and the engineering decisions behind production-oriented software. I enjoy exploring how architecture, infrastructure, and product thinking come together to solve practical problems.
 
-I'm also involved in building **Knack**, a software development initiative focused on practical digital products and engineering solutions.
 
 > Build products. Engineer systems. Solve real problems.
 
@@ -42,22 +41,11 @@ An appointment-management SaaS project focused on the needs of barbershops and s
 - Building around a structured backend and a product-first experience.
 - **Focus:** Django · API Design · SaaS Architecture
 
-### [Smart Paper Analyzer](https://github.com/mzulfikari/Smart-Paper-Analyzer)
-An AI-powered academic paper assistant designed to help users extract structured insights from research papers.
-
-- Supports a workflow for understanding research problems, objectives, methodology, findings, and limitations.
-- Brings document processing and AI-assisted analysis together.
-- **Focus:** Django · Vue · AI Integration · Document Processing
-
-### [Knack](https://github.com/knack-pardaz-dev)
-A software development initiative centered on building useful digital products and engineering solutions.
-
 ## Selected Projects
 
 | Project | What it explores | Technologies |
 | --- | --- | --- |
 | [Nobino](https://github.com/mzulfikari/Nobino) | Appointment and business-management SaaS | Python · Django |
-| [Smart Paper Analyzer](https://github.com/mzulfikari/Smart-Paper-Analyzer) | AI-assisted academic paper analysis | Django · Vue |
 | [Oil Change Management](https://github.com/mzulfikari/Oil-Change-Django) | Business workflow and service management | Python · Django |
 | [Django REST API](https://github.com/mzulfikari/rest-api-django) | Backend API development | Python · Django REST Framework |
 
@@ -114,9 +102,6 @@ I'm continuously strengthening my foundations and expanding my practical experie
 </a>
 <a href="https://github.com/mzulfikari">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://github.com/knack-pardaz-dev">
-  <img src="https://img.shields.io/badge/Knack-Explore%20GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Knack" />
 </a>
 
 <br/><br/>
